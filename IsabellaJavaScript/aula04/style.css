@@ -1,0 +1,94 @@
+/*Estilo geral para o corpo do site*/
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+/*CABEÇALHO*/
+/*Estilos gerais do cabeçalho*/
+
+.cabecalho-site{
+    display: flex; /*permite que os elementos dentro de um container sejam organizados de forma flexivel, permite ajustar o alinhamento e a distribuição de espaço*/
+    justify-content: space-between; /*ajusta os intens nas extremidades da página, os links de um lado, e as informações de outro*/
+    align-items: center; /*alinha os intens no centro vertical*/ 
+    background-color: #9e1d1d; /*cor do plano e fundo*/
+    color: #fff; /*Cor da fonte*/
+    padding: 20px; /*Espaço interno entre o conteúdo do elemento*/
+}
+
+.cabealho-site h1{
+    margin: 0;
+
+}
+
+.cabecalho-site nav a{
+    color:blue;
+    text-decoration: underline; /*formatação do texto deixando o "sobre, contato e etc" sublinhado*/
+    margin-left: 20 px /*margem a esquerda*/
+}
+ 
+.links:hover{ /* troca a cor da fonte ao passar o mouse em cima da letra*/
+    color: cyan;
+    text-decoration: underline;
+    cursor:grab; /*Muda o formarto do cursor*/
+}
+/*CONTEUDO PRINCIPAL*/
+/*Estilos aplicados com conteudo principal do site*/
+.conteudo-principal{
+    display: flex; /*deixa o desing "flexivel" deixando as informações uma ao lado da outra*/
+    flex-wrap: wrap; /*permite que as seções quebrem linha*/
+    justify-content: center; /*centraliza as seções*/
+    gap: 20px; /*Espaços externos entre as seções*/
+    padding: 20px;  /*Espaços internos entre os elementos de uma seção*/
+} 
+
+.caixa-conteudo{
+    background-color: rgb(151, 90, 90);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgb(192, 79, 79);
+    flex: 1 1 300px; /* primero 1 é usado para -> a seção cresce até ocupar todo os espaço disponível, o segundo 1 -> a seção diminui para ocupar todo o espaço disponível, 300px deterina o valor inicial, tmanho da largura*/
+    text-align: center; /*alinha todos os texto no centro*/
+}
+
+.botao{
+    background-color: rgb(31, 27, 23);
+    color:aliceblue;
+    padding: 10px 20px;
+    border:none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: backgound-color 0.3s, box-shadow 0.3s; /*trnasição de uma cor para outra*/
+}
+
+.rodape-site{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: brown;
+    color:#f0f0f0;
+    text-align: center;
+    padding: 2%;
+}
+
+.botao:hover{
+    background-color: #b81d1d;
+    transform: translateY(-1px); /*desloca o botão para cima *usand o - antes do número**/
+    box-shadow: 0 4 px 8px rgb(116, 5, 5);
+
+}
+
+/*media query -> funciona como um "se, então" para a responsividade,
+e forma que: se o site stiver na dimesão X, então algum ajuste 
+será aplicado no layout para garantir a consistência e visibilidade das informações*/
+
+@media screen and (max-width: 580px) {
+    .cabecalho-site{
+        flex-direction: column; /*em telas menores, o cabeçalho vai se empilhar*/
+        text-align: center;
+    }
+
+    .cabealho-site nav{
+        margin-top: 10px;
+    }
+
+}

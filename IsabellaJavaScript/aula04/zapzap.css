@@ -1,0 +1,32 @@
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 0;
+    background-color: #d5ecce;
+}
+
+.conteudo-principal h1{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    display: flex;
+    color:rgb(45, 68, 16);
+
+}
+
+.botao:hover{
+    background-color: #37c414;
+    transform: translateY(-1px); /*desloca o botão para cima *usand o - antes do número**/
+    box-shadow: 0 4 px 8px rgb(36, 102, 23);
+}
+.rodape-site{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: rgb(75, 165, 34);
+    color:#201919;
+    text-align: center;
+    padding: 20px;
+}
+.conteudo-principal{
+    display: flex; /*deixa o desing "flexivel" deixando as informações uma ao lado da outra*/
+    flex-wrap: wrap; /*permite que as seções quebrem linha*/
+    justify-content: center; /*centraliza as seções*/
+    gap: 20px; /*Espaços externos entre as seções*/
+    padding: 20px;  /*Espaços internos entre os elementos de uma seção*/
+}

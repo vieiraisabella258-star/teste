@@ -1,0 +1,119 @@
+/*Reset básico da tela */
+*{
+    margin: 0;
+    padding:0;
+}
+
+
+
+p {
+    color: #676fd0;
+    font-size: 16px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Cabeçalho */
+.cabecalho-blog {
+    background-color: rgb(40, 190, 190);
+    padding: 20px 0;
+    border-bottom: 2px solid #ddd;
+}
+
+.cabecalho-blog nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;  /*entralização do Menu*/
+}
+.cabecalho-blog h1 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: x-large;
+    color: rgb(8, 68, 68);
+}
+
+.cabecalho-blog a {
+    text-decoration: none;
+    color: inherit;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.cabecalho-blog ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+/* Layout Principal */
+.conteudo-principal-blog {
+    padding: 20px 0;
+}
+
+.layout-blog {
+    display: flex;
+    gap: 50px;
+}
+
+.post {
+    flex: 3;
+    background-color: rgba(255, 255, 255, 0);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px rgb(57, 184, 189);
+}
+
+.post h2 {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.post p {
+    color: rgb(0, 0, 0);
+    font-size: small;
+}
+
+/* Barra Lateral */
+.barra-lateral {
+    flex: 1;
+    background-color: rgb(215, 224, 231);
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rebeccapurple;
+}
+
+.barra-lateral a {
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(19, 49, 218);
+}
+
+.barra-lateral ul {
+    list-style: none;
+}
+
+.barra-lateral h3 {
+    font-size: 1.2em; /* Ajuste de tamanho de fonte */
+    color: rgb(8, 68, 68); /* Cor do título da barra lateral */
+}
+
+/* Rodapé */
+.rodape-blog {
+    text-align: center;
+    padding: 20px 0; /* Adicionado padding */
+    background-color: rgb(40, 190, 190);
+    color: #fff;
+}
+
+@media (max-width: 768px) {
+    .layout-blog {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .post, .barra-lateral {
+        flex: none;
+        width: 100%;
+    }
+}
